@@ -1,0 +1,5 @@
+:root{--bg:#0d1b35;--panel:#172b4d;--panel2:#20385e;--line:#5274a6;--muted:#d0ddf2;--blue:#71e7ff;--purple:#c2a7ff;--gold:#ffd08a;--green:#73efb5}
+body{background:radial-gradient(ellipse at 78% 0%,#31578d 0,#172d52 38%,var(--bg) 78%)}
+.topbar{background:#102342e8}
+.card,.hero-card{background:linear-gradient(145deg,#1b3761ee,#122949ee)}
+.dialog-wrap[hidden]{display:none!important}
