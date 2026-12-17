@@ -1,5 +1,8 @@
 # Space is For Everyone
 
+Live project: https://joyceruitian-pixel.github.io/space-is-for-everyone/index.html  
+Repository: https://github.com/joyceruitian-pixel/space-is-for-everyone
+
 ## Changelog
 
 Iterations so far: 5
