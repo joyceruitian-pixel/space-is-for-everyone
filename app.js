@@ -85,7 +85,7 @@ document.getElementById('menuButton').addEventListener('click',()=>{const nav=do
 document.getElementById('mainNav').addEventListener('click',()=>document.getElementById('mainNav').classList.remove('open'));
 window.addEventListener('hashchange',route);
 function route(){const h=location.hash.slice(1)||'home';if(h==='home')home();else if(h==='map')mapPage();else if(h==='passport')passport();else if(h==='journal')journal();else if(h==='explorer')explorer();else if(h==='more')more();else if(h==='finale')grandFinale();else if(h.startsWith('lesson/'))lessonPage(h.split('/')[1]);else if(h.startsWith('challenge/')){selectedMission=h.split('/')[1];challengePage(selectedMission);}else home();}
-const baseHandle=handle;
-function handle(action){if(action==='certificate')return certificate();return baseHandle(action);}
+document.addEventListener('click',event=>{const certificateButton=event.target.closest('[data-action="certificate"]');if(certificateButton)certificate();});
+window.addEventListener('hashchange',()=>{if(location.hash==='#certificate')certificate();});
 function route(){const h=location.hash.slice(1)||'home';if(h==='certificate')return certificate();if(h==='home')home();else if(h==='map')mapPage();else if(h==='passport')passport();else if(h==='journal')journal();else if(h==='explorer')explorer();else if(h==='more')more();else if(h==='finale')grandFinale();else if(h.startsWith('lesson/'))lessonPage(h.split('/')[1]);else if(h.startsWith('challenge/')){selectedMission=h.split('/')[1];challengePage(selectedMission);}else home();}
 applySettings();route();
